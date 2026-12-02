@@ -1,0 +1,3 @@
+# pygame-ce es la versión mantenida de pygame (funciona igual: import pygame).
+# Si prefieres el pygame "clásico", puedes sustituirlo por: pygame>=2.5
+pygame-ce>=2.5.0
